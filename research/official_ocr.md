@@ -1111,6 +1111,83 @@ Cc
 구릉 26
 ```
 
+## 2026_live21_323897
+- source: https://cpbv-community.com2us.com/board/3/323897
+
+업로드 이미지: 7개
+
+### image 2
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261201_165056_image.jpeg
+- file: research/images/2026_live21_323897_02_159331357e.jpg
+- size: 780x200
+- sha256: 159331357e5273214eef8a0aafd808e4587b15452db6b36bddbce110df976c0c
+```text
+~ ST
+SAY,
+>
+~ ㅅ프로야구. 해,
+= 구도
+%
+|
+22 -
+ㅠㅠ
+of=
+erence
+```
+
+### image 5
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261201_165129_image.png
+- file: research/images/2026_live21_323897_05_5b92e8c223.png
+- size: 668x288
+- sha256: 5b92e8c223f1e6977e5f0fbe10492fe034ec498101e93865e5175af8326bc21a
+```text
+년
+시
+&
+424
+자
+ae
+ne 1
+\
+(Fis)
+Y
+~ MATCH
+^
+~
+이벤트 매치
+```
+
+### image 6
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261201_165142_image.png
+- file: research/images/2026_live21_323897_06_6aeee9c45f.png
+- size: 668x288
+- sha256: 6aeee9c45ff327f3af33ef19bf50b40765edfea868122472d6176de9286688dd
+```text
+、 a |
+보상 선택 이벤트
+Ti.
+담신의
+>
+* 10059
+1택은
+\Y
+i =
+ey)
+2026 시즌 결산
+= NN
+```
+
+### image 7
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
+- file: research/images/2026_live21_323897_07_de4b4525e1.png
+- size: 780x200
+- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
+```text
+| 컴투
+스프로야구
+구릉 26
+```
+
 ## 2026_live20_316842
 - source: https://cpbv-community.com2us.com/board/3/316842
 
@@ -7635,499 +7712,6 @@ Cc
 ### image 28
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
 - file: research/images/2026_live10_277364_28_de4b4525e1.png
-- size: 780x200
-- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
-```text
-| 컴투
-스프로야구
-구릉 26
-```
-
-## 2026_live09_275486
-- source: https://cpbv-community.com2us.com/board/3/275486
-
-업로드 이미지: 18개
-
-### image 2
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_161853_image.jpeg
-- file: research/images/2026_live09_275486_02_159331357e.jpg
-- size: 780x200
-- sha256: 159331357e5273214eef8a0aafd808e4587b15452db6b36bddbce110df976c0c
-```text
-~ ST
-SAY,
->
-~ ㅅ프로야구. 해,
-= 구도
-%
-|
-22 -
-ㅠㅠ
-of=
-erence
-```
-
-### image 5
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_161940_image.png
-- file: research/images/2026_live09_275486_05_41511e6c5d.png
-- size: 617x918
-- sha256: 41511e6c5d753c6e4081e28aaeda38c2d99c118ef872691d73b2d0710d2599e9
-```text
-ye
-+
-lize
-22
-^
-WN
-2
-~~
-A
-se
-S
-Gag
-26
-＊
-a
-oS
-° 2s
-?.
-~
-=박성한'26
-```
-
-### image 6
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_161942_image.png
-- file: research/images/2026_live09_275486_06_5eef9f06b4.png
-- size: 617x919
-- sha256: 5eef9f06b4ee37cf83399b074e23810c11227208dde3217cb1930df8e3296912
-```text
-~ "셔
-> gasHe
-2 《 % “4 ¢ ; Cp
-- « »p? < ' a 4
-> Mc ‘\ v=. lt . .
-oF. a gyi
-. =
-^ 곽빈'26
-ㄴ
-```
-
-### image 7
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162011_image.png
-- file: research/images/2026_live09_275486_07_4a9844d9d4.png
-- size: 607x910
-- sha256: 4a9844d9d44c94ba3df5fda716995b643c19aaf5e2da388f646993864e3edccb
-```text
-/ANA\
-6)
-// ~
-~ et
-%
-/
-\
-qh!
-| >
-TS Co.
-ton
-[2
-})
-구자
-(기
-26
-```
-
-### image 8
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162012_image.png
-- file: research/images/2026_live09_275486_08_36794ac7cd.png
-- size: 606x911
-- sha256: 36794ac7cd8c1c76cb9151b3ceb0b1228f36becbed85ce35acb946cc672d5cf6
-```text
-38
-\
-“<@
->
-y &
-(
-~
-/
-|
-「
-> (ae
-LX
-|p
-김도영"26
-```
-
-### image 9
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162031_image.png
-- file: research/images/2026_live09_275486_09_279dca4441.png
-- size: 604x914
-- sha256: 279dca4441aa0bb474c71470f6298fcacc89886c3af2a6a8df77dc313bad2e13
-```text
-ㆍ
-4
-70
-년
-e™
-hag
-= ©
-tl
--
-AL.
-) ST
-= OF
-```
-
-### image 10
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162040_image.png
-- file: research/images/2026_live09_275486_10_c3b522ec94.png
-- size: 602x911
-- sha256: c3b522ec946c478c43b304bba10b803160d2b9c59bd598d5147bed25dee4d51e
-```text
-매
-Zz
-oe
-A,
-~
-\
-|
-iL
-(Ga
-ee |
-ve NANUM
->
-~ 에
-「 =
-강백호
-26
-```
-
-### image 11
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162050_image.png
-- file: research/images/2026_live09_275486_11_114d9e76a7.png
-- size: 695x2048
-- sha256: 114d9e76a707ac95a611d32667dc9feaf73c60b22df305cbac4fb75c52bd8ccd
-```text
-2026 을스타 선수 카드 타자 리스트 —<s
-선수 이름
-| 해오 |
-에 | 때 | 1 | 9
-KIA
-한준수'26
-KT
-최원준8'26
-RF
-77
-KT
-허경민'26
-3B
-63
-LG
-오스틴'26
-18
-73
-박해민'26
-4 | | | ㅋ
--
-pa fae =
-SSG
-조형우'26
-SSG
-정준재'26
-2B
-69
-SSG
-오태곤'26
-1B
-61
-드사
-양의지'26
-64
-드사
-박준순'26
-28
-66
-두산
-박찬호$'26
-Ce [wee | ㅋ | ㅋ
-세 | 9 | | …
-0 fc fs
-키움
-김건희'26
-한화
-허인서'26
-70
-한화
-문현빈'26
-LF
-73
-한화
-강백호'26
-DH
-64
-한화
-이도윤'26
-28
-66
-```
-
-### image 12
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162100_image.png
-- file: research/images/2026_live09_275486_12_b62fdd6eef.png
-- size: 803x1612
-- sha256: b62fdd6eefc4f9225589915c24747f25e8362c7415b7e8fa1479f899ddfb0665
-```text
-2026 올스타 선수 카드 투수 리스트 (21명)
-포지션
-종합 오버롤
-」
-KIA
-올러'26
-SP
-77
-KIA
-정해영'26
-RP
-67
-KIA
-성영탁'26
-CP
-68
-KT
-손동현'26
-RP
-67
-KT
-전용주'26
-RP
-68
-LG
-SUE 26
-RP
-69
-NC
-류진욱'26
-CP
-65
-NC
-전사민'26
-RP
-67
-SSG
-김건우9'26
-SP
-69
-두산
-곽빈'26
-SP
-78
-두산
-이영하'26
-CP
-70
-롯데
-김진욱<'26
-SP
-71
-롯데
-박정민'26
-RP
-68
-롯데
-현도훈'26
-RP
-69
-삼성
-이승민'26
-RP
-69
-삼성
-장찬희'26
-RP
-67
-삼성
-양창섭'26
-SP
-70
-키움
-박준현'26
-SP
-70
-키움
-안우진'26
-SP
-72
-키움
-유토'26
-CP
-69
-한화
-류현진'26
-SP
-73
-```
-
-### image 13
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162114_image.png
-- file: research/images/2026_live09_275486_13_27cf6997e8.png
-- size: 901x406
-- sha256: 27cf6997e8b48aad2271a206c17273dc9349ee22cfb56b4dd43f38aff98378cb
-```text
-40701 른 |
-<, 수 — — — — ya SSS ‘
-WN @
-옴스타전 성적이 반영된 라이브 올스타 카드 능력치를 확인하세요!
-```
-
-### image 14
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162131_image.png
-- file: research/images/2026_live09_275486_14_c0988ac8c3.png
-- size: 568x1125
-- sha256: c0988ac8c32e3e187f00f37f2e2b4711d80b2b81487dbd00d49ac7c7a6ac638d
-```text
-올스타부스트 wy @ =
-ㅠㅠ — ee
-올스타부스트
-Vz 올스타전 기록에 따라 증가한 능력치를 확인하세요.
-. 르 . ec l e
-ee ae Et
-Oe 허인서'26
-： 한화
-을 1 70
-ㆍ QVR 46
-i re 정확 선구
-LAVA | [ 7213 _ 77111 §8+10
-~ 0 Re: 주루 수비
-^ 태6311 6043-8143
-능력치 변경 리스트 때 ㅠ=
-선수 이름 파워 정확 선구 인내 주루 수비
-702 wei 9101 HAA mas wa TA
-| 98 | 281 78182 782 we NE 비티
-| 950 | nine 비테 78180 7884 we nm Me
-®
-ease © ni 79 [1 72 165 73 16 72 312 67 11 78 011
-| eae | na 64 [#1 79 [#1 77 [tl] 71 311 «69 11 80 0011
-I |
-< 뒤로가기
-```
-
-### image 15
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162141_image.png
-- file: research/images/2026_live09_275486_15_1b9c130e6a.png
-- size: 934x964
-- sha256: 1b9c130e6a5b13751b285f9207687ac515a162f5c0ea28985447f621cb6fa6f9
-```text
-본 늦련
-연관 능력
-HRA
-기
-neon
-Le on
-4|
-=o T
-치
-홈런
-파워
-개당 파워 +1
-안타
-정확
-개당 정확 +1
-(1~3루타, 홈런 포함)
-70 이상
-볼넷
-인내
-개당 인내 +1 증가
-Ac
-도루
-개당 주루 +2 증가
-삼진 비율
-선구
-[타석 수 X 2/3 - 삼진] 만큼 선구 증가
-홈런
-파워
-개당 파워 +2
-안타
-정확
-개당 정확 +2
-(1~3루타, 홈런 포함)
-69 ~ 60
-볼넷
-인내
-개당 인내 +2 증가
-Ac
-도루
-개당 주루 +3 증가
-삼진 비율
-선구
-[타석 수 - 삼진] 만큼 선구 증가
-홈런
-파워
-개당 파워 +4
-안타
-정확
-개당 정확 +3
-(1~3루타, 홈런 포함)
-60 미만
-볼넷
-인내
-개당 인내 +4 증가
-도루
-Ac
-개당 주루 +5 증가
-삼진 비율
-선구
-[타석 수 × 1.5 - 삼진] 만큼 선구 증가
-```
-
-### image 16
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162149_image.png
-- file: research/images/2026_live09_275486_16_c753e6f81a.png
-- size: 933x783
-- sha256: c753e6f81a585062035dbcadf77ce96179cb560ae96623ef355c6d3751498019
-```text
-기본 능력치 수치 기록 연관 능력치 적용 수치
-won Leon
-탈삼진 변화 개당 변화 +1
-이닝 - 자책점(타) 구위 [이닝 - 자책점(타)] 만큼 구위 증가
-70 이상
-볼넷 제구 [이닝 - 볼넷(80)] 만큼 제구 증가
-투구 수 지구력 [투구 + X 0.1] 만큼 지구력 증가
-탈삼진 변화 개당 변화 +1.5
-이닝 - 자책점(타) 구위 [이닝 X 1.5 - 자책점(6)] 만큼 구위 증가
-69 ~ 60
-볼넷 제구 [이닝 X 2 - 볼넷(80)] 만큼 제구 증가
-투구 수 지구력 [투구 4 X 0.1 X 1.5] 만큼 지구력 증가
-탈삼진 변화 개당 변화 +2
-이닝 - 자책점(타) 구위 [이닝 X 2 - 자책점(60)] 만큼 구위 증가
-60 미만
-볼넷 제구 [이닝 X 3 - 볼넷(80)] 만큼 제구 증가
-투구수 지구력 [투구 수 % 0.1 X 2] 만큼 지구력 증가
-```
-
-### image 17
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260720_162158_image.png
-- file: research/images/2026_live09_275486_17_d6f6b4b149.png
-- size: 506x785
-- sha256: d6f6b4b1496a8b7fcdcacc49fad16d0355327fac25500690be34e3d6144f4566
-```text
-포지션
-sP 곽빈(두산) 올러(14)
-RP 이승민(삼성) 정해영(1&)
-cP 이영하(두산) 성영탁(1&)
-C 양의지(두산) 허인서(한화)
-18 디아즈(삼성) 오스틴(16)
-28 박준순(두산) 박민우(<)
-38 최정(550) 김도영(14)
-55 박찬호5(두산) 김주원(8)
-정수빈(두산) 박해민(16)
-야 최원준80<[!) 박재현(14)
-구자욱(삼성) 문현빈(한화)
-DH 최형우(삼성) 강백호(한화)
-```
-
-### image 18
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
-- file: research/images/2026_live09_275486_18_de4b4525e1.png
 - size: 780x200
 - sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
 ```text

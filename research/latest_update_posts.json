@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "idx": "323897",
+      "title": "[업데이트] 21차 Live 업데이트 안내",
+      "regdate": "2026-12-01 18:00",
+      "url": "https://cpbv-community.com2us.com/board/3/323897"
+    },
+    {
       "idx": "316842",
       "title": "[업데이트] 20차 Live 업데이트 안내",
       "regdate": "2026-11-19 18:00",
@@ -71,12 +77,6 @@
       "title": "[업데이트] 9차 Live 업데이트 안내",
       "regdate": "2026-07-20 18:00",
       "url": "https://cpbv-community.com2us.com/board/3/275486"
-    },
-    {
-      "idx": "266019",
-      "title": "[업데이트] 8차 Live 업데이트 안내",
-      "regdate": "2026-07-07 18:00",
-      "url": "https://cpbv-community.com2us.com/board/3/266019"
     }
   ],
   "error": null
