@@ -1111,6 +1111,218 @@ Cc
 구릉 26
 ```
 
+## 2026_live22_324425
+- source: https://cpbv-community.com2us.com/board/3/324425
+
+업로드 이미지: 16개
+
+### image 2
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_160720_image.jpeg
+- file: research/images/2026_live22_324425_02_a3abe0f469.jpg
+- size: 780x200
+- sha256: a3abe0f4694c941f6335677f6cf98363d752127a9fa61631b0e670bda7b20fcb
+```text
+-- eee |. 20 0프로야구 - 26
+. LIWE iH ㅁ 0 a a a ee on ay” ~
+```
+
+### image 5
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_160801_image.png
+- file: research/images/2026_live22_324425_05_d66437484d.png
+- size: 668x288
+- sha256: d66437484de0b923016fd54b0db2f9a2b1085c0fa72f835e94b0d0d0b24e135a
+```text
+「
+~
+4
+GOLC
+ase
+(¢ TI
+원 이벤트
+i
+```
+
+### image 6
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_160850_image.png
+- file: research/images/2026_live22_324425_06_a0859e8687.png
+- size: 668x288
+- sha256: a0859e8687de9b09c1830d034a98bed9fd38472f682994a703f0a83b5c816f1d
+```text
+= 수
+태그 > ~
+=
+| aw
+Sag,
+TV
+ㆍ
+- > 겨
+Z
+02
+2 2
+<
+~
+Ze
+~ > 플레이 OWE
+7
+ELEN
+=
+py 2N a
+=
+```
+
+### image 7
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161041_성영탁.gif
+- file: research/images/2026_live22_324425_07_e79155abe6.jpg
+- size: 400x600
+- sha256: e79155abe6ab535040a79c320af22eca866ef9c97189566fb8e134368cec8fe3
+```text
+a ce one.
+때 aA
+= - 고 아다 = Seated ai
+= = => j = —— ———
+es SSS 00 wy = se - ——
+as a a a uf 가
+~ :
+‘oe iy
+= = . -덩
+ee Se SSS SS SS
+Sees ‘ SSS
+oo _ a ee
+```
+
+### image 8
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161045_정현수.gif
+- file: research/images/2026_live22_324425_08_4af95fb67d.jpg
+- size: 400x600
+- sha256: 4af95fb67dde375a6354ef11dad7c46ab731c0742ca12ac43b3d34ba6b42bdb0
+```text
+에 ,
+SS pers :
+an 내
+Se a 주르 손준 스즈 020 스은
+SSS 0 SSS SS ee 드
+Se SSS
+a SS ee ee 주
+—— = - = SS SS SS Se
+ee SSS =
+```
+
+### image 9
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161050_배찬승.gif
+- file: research/images/2026_live22_324425_09_ecadf0550d.jpg
+- size: 400x600
+- sha256: ecadf0550d2a1f21633de95b2dc69aefb7b3c33e60df52ccfddc8f7feb420919
+```text
+SSS = ee
+= 3
+ee 00000
+SS SSS
+= -.… - -- llti(iti SSeS 후아
+사스 _ Se
+SS ^, eee SS
+aa SSS ^ Se
+SS 그 _ 2 시주 ~
+수스 = << ~ = E = =
+SS eS - -- 개 oe 으
+SS 쓴 ———S Ba
+= ~ . ee 시 ~ ~ - ~
+= _--=
+```
+
+### image 10
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161054_박승민.gif
+- file: research/images/2026_live22_324425_10_47d646281a.jpg
+- size: 400x600
+- sha256: 47d646281ac55416a2342fdfeef05c895122942f60924c26dad67c004c3c8287
+```text
+Ht
+‘ X
+ae, |, 년
+i a :
+a * ————— aa
+-_ oe
+\
+Se ee SSS
+= 스스 스이 스스
+… SS ae = Se 으으
+```
+
+### image 11
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161057_한희민.gif
+- file: research/images/2026_live22_324425_11_f855041d94.jpg
+- size: 400x600
+- sha256: f855041d948b347a5f502b7dcb6235e27e0791064bb1943e60e50f2237f7092a
+```text
+ㅣ
+학의 < : = =
+» # = 00 : LS = = = = - ——
+nade |
+니그 1] rm
+“3 pet —
+/ ott
+Veh VAY
+= 을 고 아구 a 으으 스스 수스
+~ a -- ~ SSS
+' ee. eS SSS SS SS SS 수
++ 0 ^ = SS SS 스오 2
+… ~ = ae a eS ae ee
+```
+
+### image 12
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161201_사우어kt.png
+- file: research/images/2026_live22_324425_12_1f2dae652b.png
+- size: 450x611
+- sha256: 1f2dae652bb9cd3a6f313676567e6a4edd800735e68be7e128046f841f387ca7
+```text
+Li
+사우어
+```
+
+### image 13
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161205_이준혁NC.png
+- file: research/images/2026_live22_324425_13_c3c36820ca.png
+- size: 450x611
+- sha256: c3c36820caaaba11925ebe0d540a24ab2e787adda2ae5a30a5f674b36feceed0
+```text
+|
+a 4
+^
+<
+이준혁
+```
+
+### image 14
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161209_전영준SSG.png
+- file: research/images/2026_live22_324425_14_fbfc971a6a.png
+- size: 450x611
+- sha256: fbfc971a6ac9c91be27fdb56f4af09b17dcf7f06cea1704c172e5c96b0d79561
+```text
+을 그 호 으 |
+전영준
+```
+
+### image 15
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261208_161214_홍민기롯데.png
+- file: research/images/2026_live22_324425_15_87d1c733aa.png
+- size: 450x611
+- sha256: 87d1c733aa9d360c01f5c4327bf7f3b46ec1b4f0b01904132b4ebbafee49dbff
+```text
+Q)
+a
+홍민기
+```
+
+### image 16
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
+- file: research/images/2026_live22_324425_16_de4b4525e1.png
+- size: 780x200
+- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
+```text
+| 컴투
+스프로야구
+구릉 26
+```
+
 ## 2026_live21_323897
 - source: https://cpbv-community.com2us.com/board/3/323897
 
@@ -7100,618 +7312,6 @@ CP
 ### image 17
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
 - file: research/images/2026_live11_278793_17_de4b4525e1.png
-- size: 780x200
-- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
-```text
-| 컴투
-스프로야구
-구릉 26
-```
-
-## 2026_live10_277364
-- source: https://cpbv-community.com2us.com/board/3/277364
-
-업로드 이미지: 28개
-
-### image 2
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_175025_260410V26780port22.jpg
-- file: research/images/2026_live10_277364_02_c410cc570b.jpg
-- size: 780x200
-- sha256: c410cc570b965d7656ee8f2ba0cbf6b05e2b27aa975ab058fec58f4b4100a123
-```text
-~
-TAY,
->
-~~ a 주조
-~ .프로야구 해,
-j-
-22 -
-때
-- ㅠㅠ
-티비는
-```
-
-### image 5
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165853_image.png
-- file: research/images/2026_live10_277364_05_55d43bfb13.png
-- size: 716x638
-- sha256: 55d43bfb13caffb2ad9baa9ad193417358eb8fa118e089d00ebdd54ee8c46d65
-```text
-소속팀
-포지션
-KIA
-하주석
-55
-NC
-블레인
-18
-SSG
-임근우
-RF
-두산
-TOW
-르스미
-RF
-1B
-두산
-세베리노
-삼성
-Zaz
-더 모즈
-5
-CF
-삼성
-자승혀
-oowuw
-55
-한화
-박정현5
-```
-
-### image 6
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165902_image.png
-- file: research/images/2026_live10_277364_06_91710090fd.png
-- size: 649x1267
-- sha256: 91710090fd46d3f9a8c61b6e03a9ba090fb309f4f544dcbff9de57e6a0809cb4
-```text
-포지션
-kt
-Us
-SP
-NC
-김준원
-RP
-NC
-송명기
-RP
-SSG
-김민준
-SP
-SSG
-아빌라
-SP
-SSG
-서진용
-RP
-SSG
-백승건
-RP
-두산
-타카다
-RP
-롯데
-이이무라
-RP
-삼성
-페덱
-SP
-삼성
-이재희
-RP
-삼성
-김백산
-SP
-키움
-정다훈
-RP
-한화
-장유호
-RP
-한화
-강재민
-RP
-한화
-권민규
-RP
-한화
-이형범
-RP
-```
-
-### image 7
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165908_image.png
-- file: research/images/2026_live10_277364_07_6b668efff8.png
-- size: 829x140
-- sha256: 6b668efff82fee07bcda4518000ef2ae20c86c8cbb1ebb0e64f37f90b28dff7f
-```text
-소속팀
-실명
-가명
-SSG
-마드리스
-마르코스
-나
-```
-
-### image 8
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165916_image.png
-- file: research/images/2026_live10_277364_08_5e02cb8ff8.png
-- size: 936x1409
-- sha256: 5e02cb8ff8d2397b26f8997519d71e733352d5f0efd2c643d5d3c20ebf9571d8
-```text
-기존 포지션
-변경 포지션
-KIA
-김규성
-18
-28
-KIA
-Hoo
-uT 4
-3B
-1B
-KIA
-박정우
-나
-RF
-kt
-안치영
-나
-RF
-kt
-Tou
-류현인
-3B
-2B
-NC
-천재환
-나
-CF
-NC
-도태훈
-3B
-1B
-NC
-박시원8
-CF
-RF
-SSG
-고명준
-18
-3B
-두산
-오명진
-28
-18
-두산
-김대한
-나
-RF
-롯데
-장두성
-RF
-CF
-롯데
-김동혁5
-RF
-CF
-삼성
-심재훈
-28
-55
-삼성
-양우현
-28
-55
-키움
-추재현
-RF
-LF
-키움
-안치홍
-18
-28
-키움
-박주홍5
-나
-CF
-키움
-히우라
-DH
-LF
-```
-
-### image 9
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165923_image.png
-- file: research/images/2026_live10_277364_09_1aa67038d8.png
-- size: 932x503
-- sha256: 1aa67038d8e350851e62f19a4384f430e03deb3e744f9f0bf85577d438c7f327
-```text
-소속팀 선수 이름 기존 포지션 변경 포지션
-NC 원종해 RP sp
-NC 전사민 RP cP
-두산 김택연 cP RP
-삼성 이승현5 sp RP
-키움 정현우 sp RP
-한화 박준영0 RP sP
-```
-
-### image 10
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_165932_image.png
-- file: research/images/2026_live10_277364_10_c09fe45c81.png
-- size: 668x288
-- sha256: c09fe45c8156386fc7797d5142f27ad672b79a1b033681ce4bfa7bf8dec33a02
-```text
-|
-\\\
-MV a
-INOS
-oO
-wee
-(~) os
-| om ~
-=
-^
-\
-| a
-ge
-2 © of Hi!
-들
-=] (
-A
-Ca
-=
-```
-
-### image 11
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170008_image.png
-- file: research/images/2026_live10_277364_11_66932be9ab.png
-- size: 668x288
-- sha256: 66932be9ab79ab37c6f372841a002f486a79bd04c983b65863cdb56e984deae1
-```text
-| 산주 — -
-Ee iC; ： 를 S|
-| (0) Cul es ~ 개
-w ? /,및 SSeS oe
-```
-
-### image 12
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170036_image.png
-- file: research/images/2026_live10_277364_12_e987613d48.png
-- size: 1169x569
-- sha256: e987613d48ce76cb4a26481a4a8bc5a18e7484cb0458921cc5c18b775689931d
-```text
-아이템명 필요 스타 기존 변경된 구매 가능 횟수 구단 레벨 제한
-팀 일반 확정권 1 1,500 주 1회 주 10회 .
-일반 등급 보호권 %1 500 주 1회 주 10회 -
-5성 조합 FEE x1 1,000 #13 주 103| 40
-임팩트 등급 보호권 %×1 5,000 월 1회 월 10회 50
-임팩트 조합 JHE x] 2,500 월 1회 월 10회 50
-시그니처 등급 bes x! 10,000 월 1회 월 10회 60
-시그니처 조합 카드 x1 5,000 월 1회 월 10회 60
-```
-
-### image 13
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170045_image.png
-- file: research/images/2026_live10_277364_13_9b5eb9b452.png
-- size: 1845x2048
-- sha256: 9b5eb9b45211d079a6c75ad681f0243a528094b34a7dedf88e32e8f96235eccf
-```text
-스타디움 샵
-@ =
-만
-Vv
-P
-0+ @
-90/90 +
-oF te
-아이템
-we 스타 상품
-@ 포인트 상품
-고늬그 민더 ㄱㅡ
-eu ow tre
-난닝 C7 들떠 1
-AI—t“IA1 Ok 71-i%!
-per 100
-ye 500
-ye 1,500
-pv 1,000
-sv 3,000
-주간 구매 제한 0/1
-주간
-Hi Mme:| Ae
-=
-kts 에
-LAYER
-KKKKK
-Aa
-+ ~
-=
-op
-《
-레벨 40에ㅅ
-50어
-레벨^50에ㅅ
-~
-구매 가능
-SEASON
-449344444
-~
-Ss eesetsettites
-ㄴ+++9*+444444++
-seeeeeed
-333333339BEBE ES
-Ssacegeseasecess
-i
-5성 시즌 카드 랜덤팩
-5성 조합 카드
-임팩트 등급 보호권
-임팩트 조합 카드
-시그니처 등급 보호권
-| oui
-에
-=a
-oe 1,000
-즈이 비
-0800
-sx 10,000
-월간 구매 제한 0
-zt 구매 eld Z 10
-VAC IAG IALIAN
-보기
-11111
-' 낮악엇바나나.
-;
-i
-“POS SELECT
-F
-레벨 60에
-《
-구
-내
-~석
-he.
-'
-Deseseseeed
-it
-14444
-PI rreereeseeersisHl
-시즌 5성 포지션
-시그니처 조합 카드
-선택팩
-5,000
-※5,000
-00
-oe
-```
-
-### image 14
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_182003_image.png
-- file: research/images/2026_live10_277364_14_a5fffe16f8.png
-- size: 1281x479
-- sha256: a5fffe16f82969dd842eef7288e7e70f650a4687762277159c3763a70c1fb7f2
-```text
-스킬 아이콘 및 이름 스킬 설명
-파워, 정확이 [1/1/2/2/3/3/4/4/5/5] 증가합니다.
-반대 손 투수를 상대할 때 상대 투수의 구위가
-스위치 히터 (타자) [1/2/3/4/5/6/8/10/12/14] 감소합니다.
-양타자일 때 타자의 파워, 정확, 선구, 인내가 추가로
-[2/3/3/4/4/5/5/6/6/7] 증가합니다.
-```
-
-### image 15
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170355_벤자민.gif
-- file: research/images/2026_live10_277364_15_7d8fa0e030.jpg
-- size: 400x600
-- sha256: 7d8fa0e030968dc6ae70edac8c2b6f9a031992faba758f8d1eff97253b26a3ef
-```text
-소소 = = == = wh 짜 a 39 B= = = =
-se eee 2S
-3 개 Se 발 4
-i
-—— | :
-— Se ~ yo ee …- ‘
-a ee eS ee ee 고
-Sr Se Sas 고 즈으2
-= eS ee, ee SSS
-i ee 어
-= =” eS 그 가 수온
-= = =e a =a ㆍ
-~ 이 = | 으수 으수 조스 =
-= SS Ee, Ee - 0 0 =
-~ - =: ~ ㆍ Se! ~ < 은
-```
-
-### image 16
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170348_박승규.gif
-- file: research/images/2026_live10_277364_16_5fd4d9760e.jpg
-- size: 400x600
-- sha256: 5fd4d9760e117baa4421f880ae6123a150ef4e735c9043bfa53ff6560532cc5e
-```text
-ie 제 Ｌ
-x ¥ Z vit, ; 이 + :
-isc, ae | : :
-, Mra ss ss ： f ~ on
-A A WA 하거 00 .
-니시오 ~ 【 4 「
-SAT CP site Rie i, ce he MoS of -
-= = 츠크 a!
-```
-
-### image 17
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170351_문동환.gif
-- file: research/images/2026_live10_277364_17_d9b99775b3.jpg
-- size: 400x600
-- sha256: d9b99775b379aa68a978ac033595c478d603fdb8b53587abe625bf117e3481a7
-```text
-티아 ———————
-a ea es =e 0 >
-el . : : —
-oe ey | Se Fp UR ata
-Se 아디 bt 는 스스 Oe ET
-ea ee ah = Se ee 두으으 두
-See = fa ae 그으그 구사수도
-ees eee ee ee
-Se ee ie aa ee ee
-“= oe ea are = a ee es
-Soe i SY 3) Rt Pe ee
-— ===즉 Flea = 스스 소지 거잭저
-```
-
-### image 18
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170409_조정훈.gif
-- file: research/images/2026_live10_277364_18_9669632cb3.jpg
-- size: 400x600
-- sha256: 9669632cb348758497a91628d7e108e3b1245689373059963ac31db45cf894ee
-```text
-아니 pt bt pd
-|
-uv
-< @
-zoe
-, 자명
-~ i = = = oe -
-~ = ee Ss
-SE ee ee ~ = == a=
-```
-
-### image 19
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170338_이상윤.gif
-- file: research/images/2026_live10_277364_19_2aaa11e7e1.jpg
-- size: 400x600
-- sha256: 2aaa11e7e16cff9017b3b56d582e168ccb8be815deab39b1152888e644b0d1e3
-```text
-빼다
-aes == a
-16
-ey car il
-~
-도 돌스
-```
-
-### image 20
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170334_이로운.gif
-- file: research/images/2026_live10_277364_20_3538157ce5.jpg
-- size: 400x600
-- sha256: 3538157ce50b1718ffd285c2cff025b26c938212e4dbeb7d0c08059985d9bfa0
-```text
-——— ey = ost = SS =
-- | 1 i 1 i = = =e : : =
-pase , |
-```
-
-### image 21
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170329_김시훈.gif
-- file: research/images/2026_live10_277364_21_c46a2f555f.jpg
-- size: 400x600
-- sha256: c46a2f555f6438e4e6848f3073db646cd32f67a05dd59b638ad00e1bd059d96b
-```text
-Laer Saas pe Sea ee ee
-“a “*. -… pees - = = ㅡ-
-아우스 오기 Sey Oe see ereee = ee 호오
-ee 사어 se ar comiboruarutstnae
-a ee al Sa
-oe mm 이이
-= 개 eee eee
-Ft |
-ee eS et 1 0
-= 새시 = 으으 eS
-디기 이 기아 고 사가 이가 a ed a a an ee
-ee ee 우우 Bie See
-Se ee, ES See eee
-Se 즈2002
-Ss ee 수여 ==. Ss SS ee ee
-ee | —S 우오오 = =
-= ee Sy 제 = 구스 ~ =
-Sees ee SS SS Se
-SS ee 1 스즈 스스 스스
-= 주스 으으 그 그 스수승주 수
-```
-
-### image 22
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170516_최민석두산.png
-- file: research/images/2026_live10_277364_22_40537a6b5a.png
-- size: 450x611
-- sha256: 40537a6b5a374305bf879cfe9430ebdff327df4ebffcfd9d8bc3932dc3b511cd
-```text
-4 2.
-|
-최민석
-```
-
-### image 23
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170518_박승규삼성.png
-- file: research/images/2026_live10_277364_23_61b7a8f1b9.png
-- size: 450x611
-- sha256: 61b7a8f1b911025598e42e59afa5e66018152fd35853f9e6f384328e055957ff
-```text
-박승규
-```
-
-### image 24
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170522_에르난데스S한화.png
-- file: research/images/2026_live10_277364_24_e786483629.png
-- size: 450x611
-- sha256: e78648362956fbff24a4586ec3aca087127bede43c067cc815e39476848b30e7
-```text
-we
-4° >
-4 2
-노하:
-에르난데스6
-```
-
-### image 25
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170525_김성진키움.png
-- file: research/images/2026_live10_277364_25_c8e1e96281.png
-- size: 450x611
-- sha256: c8e1e96281c1eaae187bd7e77710c95193a50d13d6c8b26c47d82c836a81ae99
-```text
-K
-a
-Ne
-김성진
-```
-
-### image 26
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170536_image.png
-- file: research/images/2026_live10_277364_26_6d63a137b8.png
-- size: 704x141
-- sha256: 6d63a137b8a9b9ed33adfeec3e36388d07c696a6ee45a753636616e17a50cfc2
-```text
-소속팀
-기존
-벼
-경
-kt
-로우먼
-로건
-```
-
-### image 27
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260804_170620_image.png
-- file: research/images/2026_live10_277364_27_11c7f79e19.png
-- size: 747x149
-- sha256: 11c7f79e199f5f411a98f3268667a68f7bc34d27633e39b4143871a20f774e98
-```text
-소속팀 개명 전 개명 후
-한화 장지수 장유호
-Cc
-```
-
-### image 28
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
-- file: research/images/2026_live10_277364_28_de4b4525e1.png
 - size: 780x200
 - sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
 ```text
