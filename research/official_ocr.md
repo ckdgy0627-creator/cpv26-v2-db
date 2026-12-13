@@ -6753,7 +6753,34 @@ ee 호구 ae = ————
 
 ### image 11
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260901_164658_SSG최민준.gif
-- ERROR: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer'))
+- file: research/images/2026_live12_280255_11_23dd1d1f76.jpg
+- size: 400x600
+- sha256: 23dd1d1f76842806ecf18d6838e89f407b2c55d001007607f65122c14f56176e
+```text
+AND
+=
+—
+a
+=
+00006
+——
+<2
+~여수
+-
+=
+—
+견
+~ —
+=
+=
+=
+—
+~
+Sere
+Set
+tte
+Bu,
+```
 
 ### image 12
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260901_164500_삼성이호성s.gif
