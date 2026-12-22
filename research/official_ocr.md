@@ -3,7 +3,7 @@
 자동 수집 결과입니다. OCR은 후보 추출용이며, DB 확정은 공식 원문/인게임 카드와 교차 검증한 값만 사용합니다.
 검증 실패/애매한 OCR 값은 cards DB에 자동 반영하지 않습니다.
 
-- 자동 발견 관련 게시글: 13개
+- 자동 발견 관련 게시글: 14개
 - discovery error: 없음
 
 ## 2026_live09
@@ -1103,6 +1103,91 @@ Cc
 ### image 28
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
 - file: research/images/2026_live10_28_de4b4525e1.png
+- size: 780x200
+- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
+```text
+| 컴투
+스프로야구
+구릉 26
+```
+
+## 2026_live23_346596
+- source: https://cpbv-community.com2us.com/board/3/346596
+
+업로드 이미지: 7개
+
+### image 2
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261222_113437_image.jpeg
+- file: research/images/2026_live23_346596_02_a3abe0f469.jpg
+- size: 780x200
+- sha256: a3abe0f4694c941f6335677f6cf98363d752127a9fa61631b0e670bda7b20fcb
+```text
+-- eee |. 20 0프로야구 - 26
+. LIWE iH ㅁ 0 a a a ee on ay” ~
+```
+
+### image 5
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261222_113511_image.png
+- file: research/images/2026_live23_346596_05_e7ff956fe8.png
+- size: 1365x537
+- sha256: e7ff956fe85d9262aac72263f6bea0c2e8da5b27e86aaf6cc72bec18199aca19
+```text
+아이템명
+제작 재료
+제작 가능 횟수
+제작식 오픈 조건
+5성 시즌/라이브 선수 카드 or 5성 제작 카드 ×5
+임팩트 카드 구단선택팩 ×1
+계정당 1회
+구단 레벨 10 달성
+포인트 ×/500,000
+4성 시즌/라이브 선수 FE or 44 제작 카드 x10
+골든글러브 Eek x1,000
+포인트 /300,000
+계정당 1회
+구단 레벨 10 달성
+4성 시즌/라이브 선수 AE or 44 제작 카드 x5
+시그니처 조합 카드 ×1
+계정당 1회
+구단 레벨 10 달성
+포인트 /100,000
+3성 시즌/라이브 선수 카드 or 3성 제작 카드 x10
+5성 시즌 카드 구단선택팩 ×1
+계정당 1회
+구단 레벨 10 달성
+포인트 /100,000
+= x100
+34 시즌/라이브 선수 카드 or 3성 제작 카드 x5
+계정당 3회
+구단 레벨 10 달성
+포인트 x50,000
+```
+
+### image 6
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20261222_113516_image.png
+- file: research/images/2026_live23_346596_06_466609e250.png
+- size: 668x288
+- sha256: 466609e2506b9c62bdbacaad48aa1502b26a3ae167c0e2e0c1e3fbd9d49b5ad6
+```text
+qi
+;
+20
+wy
+“a
+sues Aoich!
+구단 왕조
+『
+"
+{
+프로젝트
+Li?)
+승리 시 보상 획득 가능
+”
+```
+
+### image 7
+- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
+- file: research/images/2026_live23_346596_07_de4b4525e1.png
 - size: 780x200
 - sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
 ```text
@@ -6956,362 +7041,6 @@ i
 ### image 24
 - url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
 - file: research/images/2026_live12_280255_24_de4b4525e1.png
-- size: 780x200
-- sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
-```text
-| 컴투
-스프로야구
-구릉 26
-```
-
-## 2026_live11_278793
-- source: https://cpbv-community.com2us.com/board/3/278793
-
-업로드 이미지: 17개
-
-### image 2
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_182914_260410V26780port22.jpg
-- file: research/images/2026_live11_278793_02_c410cc570b.jpg
-- size: 780x200
-- sha256: c410cc570b965d7656ee8f2ba0cbf6b05e2b27aa975ab058fec58f4b4100a123
-```text
-~
-TAY,
->
-~~ a 주조
-~ .프로야구 해,
-j-
-22 -
-때
-- ㅠㅠ
-티비는
-```
-
-### image 5
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181541_image.png
-- file: research/images/2026_live11_278793_05_5a640b0766.png
-- size: 697x245
-- sha256: 5a640b0766cc226233dedf408c6fe11104442189ec5b84ce224c836e869e1c7f
-```text
-소속팀
-선수 이름
-포지션
-LG
-카라스코
-SP
-롯데
-이진하
-RP
-한화
-짐머맨
-SP
-```
-
-### image 6
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181546_image.png
-- file: research/images/2026_live11_278793_06_efe4897f94.png
-- size: 915x133
-- sha256: efe4897f9476166699950959483711a2041056e0d07b6614166d4b6ce11ca81f
-```text
-| 소속팀 | 실명 | 가명 | 포지션
-48, 보스 | sl | sp
-```
-
-### image 7
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181554_image.png
-- file: research/images/2026_live11_278793_07_32a3177640.png
-- size: 668x288
-- sha256: 32a3177640e10b529c43d7fa672577c8d6bd318b0fd127ea090b9ccf0e4cd93c
-```text
-원
-ber 0
-AGA IN 2008!
-=
-~~
-야구의 =
-개고
-=
-이벤트 매치
-Pr
-```
-
-### image 8
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181558_image.png
-- file: research/images/2026_live11_278793_08_9337f1729f.png
-- size: 668x288
-- sha256: 9337f1729f490ba6c145bcf6841711ed332742fbffe76d6a341f01a767475a8a
-```text
-SS
-eS
-AGAIN ‘2008!
-=e
-Las
-ef
-é
-UF
-5 BW
-“OF
-ie
-a AN
-이벤트 상점
-```
-
-### image 9
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181621_image.png
-- file: research/images/2026_live11_278793_09_a5c2591b10.png
-- size: 512x512
-- sha256: a5c2591b105ce013887377d39bad231fd6f15a10423fa77deb2d44bb399539a4
-```text
-eM KOREA
-CHEERNG
-| Kour
-가대표
-```
-
-### image 10
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181624_image.png
-- file: research/images/2026_live11_278793_10_7344958259.png
-- size: 512x512
-- sha256: 73449582591dad80da8f212b35551d7e537279e61d79f07779806b020d00092a
-```text
-CHEERING
-파이팅!
-국가대표
-```
-
-### image 11
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181646_image.png
-- file: research/images/2026_live11_278793_11_b38ee4ec23.png
-- size: 686x1390
-- sha256: b38ee4ec23fee4f548290b5a2f20af152e8e30169dd6dce6de4e6b16e70fa944
-```text
-[여름사나이] 임팩트 신규 타자 리스트 (18명)
-KIA
-LF
-74
-카스트로
-KIA
-하주스
-a a |
-73
-KIA
-2B
-73
-김선빈
-kt
-힐리어드
-나
-76
-kt
-RF
-72
-조용호5
-LG
-류지현
-55
-75
-LG
-RF
-73
-이진영8
-NC
-이우성
-나
-71
-NC
-RF
-75
-나성범
-SSG(SK)
-최정
-3B
-76
-SS
-74
-SSG(SK)
-박진만
-두산
-정수빈
-CF
-75
-나
-75
-두산
-김재환
-롯데
-레이예스5
-나
-75
-김성유
-RF
-76
-삼성
-oouv
-삼성
-tot
-조동차
-3B
-72
-2B
-74
-키움
-서건창
-한화
-김태연
-18
-73
-```
-
-### image 12
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181649_image.png
-- file: research/images/2026_live11_278793_12_89b50b263d.png
-- size: 688x1539
-- sha256: 89b50b263dc7d29b854a17128c6aacfddfe9a590e1e776448c1cc3389bb86111
-```text
-[여름사나이]
-OINHE 시
-ㅋㅋ
-nu
-규 투수 리스트 (208)
-KIA
-바즈
-1
-표
-RP
-73
-kt
-배제성
-SP
-75
-LG
-Tew
-가호
-RP
-73
-소 조여
-LG
-ㄴㄴ =
-CP
-74
-NC
-김영규
-RP
-72
-SSG
-이건욱
-RP
-71
-550 (쌍방울
-김원형
-SP
-77
-두산
-이용찬
-CP
-72
-두산(28)
-김상진8
-SP
-77
-롯데
-스트레일리
-SP
-77
-롯데
-진명호
-RP
-70
-롯데
-김강현
-RP
-72
-삼성
-최지광
-RP
-73
-삼성
-김재윤
-CP
-73
-키움
-후라도
-SP
-75
-키움
-유토
-CP
-73
-키움(현대)
-정명원
-SP
-77
-한화
-강재민
-RP
-70
-한화
-장유호
-RP
-73
-한화(빙그레)
-이상군
-SP
-76
-```
-
-### image 13
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181655_image.png
-- file: research/images/2026_live11_278793_13_4b39f365a5.png
-- size: 668x288
-- sha256: 4b39f365a52038236d3a6b03cff5d77ff74daa3a29934f2e2f12e9fb5505496e
-```text
-ㄴ IMPACT
-A 018 aor
-: 출시 기념 이벤트 경기 Pay,
-매지
-082
-```
-
-### image 14
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181741_image.png
-- file: research/images/2026_live11_278793_14_69e613d693.png
-- size: 678x269
-- sha256: 69e613d693eb081edd4012b9d50d914c7ceb572e59545807ac65585db26fbf2a
-```text
-[얼리스타터] 임팩트 신규 투수 리스트 (2명)
-소속팀
-선수 이름
-종합 오버롤
-kt
-김재윤
-73
-NC
-CP
-원종현
-72
-```
-
-### image 16
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260818_181855_image.png
-- file: research/images/2026_live11_278793_16_67a0205c27.png
-- size: 861x638
-- sha256: 67a0205c27b3311f1ff843813a89170d3240d0f381de35dd859384b056e045a3
-```text
-제작 재료 획득 라커룸 포인트
-스위치 히터 임팩트 카드 ×1
-구단 무관 5성 카드 x10
-300 한계 돌파 카드 ×1
-강화 카드 합계 x1000
-10
-코인 합계 x200
-훈련 경험치 합계 x5,000,000
-훈련 atte x1000
-포인트 /10,000,000
-```
-
-### image 17
-- url: https://hive-fn.qpyou.cn/webdev/community_cpbv22/upload/20260423_143421_260123V26780x200.png
-- file: research/images/2026_live11_278793_17_de4b4525e1.png
 - size: 780x200
 - sha256: de4b4525e119302dd82db6653beed51c9e3f9be1fc63e5e98e345d22765a536c
 ```text
